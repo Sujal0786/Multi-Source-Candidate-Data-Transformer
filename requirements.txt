@@ -1,0 +1,40 @@
+# Eightfold Multi-Source Candidate Data Transformer
+# ================================================
+# Python 3.10+ required
+#
+# Core Dependencies (with justifications):
+#
+
+# Phone number parsing & normalization to E.164 format
+# WHY: Google's libphonenumber is the industry gold standard for phone validation.
+# It handles 200+ country formats and produces consistent E.164 output.
+# Alternative considered: regex — too fragile, can't validate actual number validity.
+phonenumbers>=8.13.0
+
+# Flexible date/time parsing for normalizing varied date formats
+# WHY: Handles ambiguous formats (Jan 2023, 01/2023, 2023-01) that strptime can't.
+# Essential for parsing dates from unstructured recruiter notes.
+python-dateutil>=2.8.0
+
+# ISO-3166 country code lookup and validation
+# WHY: Provides authoritative ISO standard data. We need alpha-2 codes per the schema.
+# Alternative considered: hardcoded dict — doesn't cover edge cases like "Republic of Korea".
+pycountry>=22.3.0
+
+# Fuzzy string matching for candidate deduplication
+# WHY: Levenshtein-based matching catches name variations (e.g., "John Doe" vs "Doe, John").
+# Critical for cross-source candidate matching when emails don't overlap.
+thefuzz[speedup]>=0.20.0
+
+# HTTP client for GitHub API integration
+# WHY: Clean API, connection pooling, timeout support. Better than urllib for API calls.
+requests>=2.28.0
+
+# JSON Schema validation for output verification
+# WHY: Ensures output conforms to the requested schema before delivery.
+# Catches type mismatches, missing required fields at validation time.
+jsonschema>=4.17.0
+
+# Testing framework
+# WHY: De facto Python testing standard. Fixtures, parameterization, clear output.
+pytest>=7.0.0

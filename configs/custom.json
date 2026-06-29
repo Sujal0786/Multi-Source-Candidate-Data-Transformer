@@ -1,0 +1,59 @@
+{
+  "fields": [
+    {
+      "path": "full_name",
+      "type": "string",
+      "required": true,
+      "description": "Candidate's full name"
+    },
+    {
+      "path": "primary_email",
+      "from": "emails[0]",
+      "type": "string",
+      "required": true,
+      "description": "First (highest-confidence) email address"
+    },
+    {
+      "path": "phone",
+      "from": "phones[0]",
+      "type": "string",
+      "normalize": "E164",
+      "description": "Primary phone number in E.164 format"
+    },
+    {
+      "path": "city",
+      "from": "location.city",
+      "type": "string",
+      "description": "City extracted from nested location object"
+    },
+    {
+      "path": "country",
+      "from": "location.country",
+      "type": "string",
+      "description": "Country extracted from nested location object"
+    },
+    {
+      "path": "skills",
+      "from": "skills[].name",
+      "type": "string[]",
+      "normalize": "canonical",
+      "description": "Flat list of skill names with canonical casing"
+    },
+    {
+      "path": "github",
+      "from": "links.github",
+      "type": "string",
+      "description": "GitHub profile URL"
+    },
+    {
+      "path": "years_experience",
+      "type": "number",
+      "description": "Estimated total years of professional experience"
+    }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "null",
+  "output_format": "json",
+  "description": "Custom configuration demonstrating field selection, renaming (emails[0] -> primary_email), and reshaping (location.city -> city). Provenance is disabled for a leaner output suitable for downstream integrations."
+}

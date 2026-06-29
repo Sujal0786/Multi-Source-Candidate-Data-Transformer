@@ -1,0 +1,323 @@
+[
+  {
+    "full_name": "Priya Sharma",
+    "primary_email": "priya.sharma@techcorp.com",
+    "phone": "+919876543210",
+    "city": "Bangalore",
+    "country": "IN",
+    "skills": [
+      "python",
+      "java",
+      "aws",
+      "docker",
+      "postgresql",
+      "react",
+      "kubernetes"
+    ],
+    "github": "https://github.com/priyasharma",
+    "years_experience": 5.0,
+    "_confidence": {
+      "overall": 0.809,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 0.9,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.5,
+        "experience": 0.925,
+        "education": 0.725,
+        "skills": 0.452
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "full_name": "John M. Doe",
+    "primary_email": "john.doe@gmail.com",
+    "phone": "+15551234567",
+    "city": "Austin",
+    "country": "US",
+    "skills": [
+      "javascript",
+      "react",
+      "nodejs",
+      "typescript",
+      "mongodb",
+      "graphql",
+      "docker"
+    ],
+    "github": null,
+    "years_experience": 3.0,
+    "_confidence": {
+      "overall": 0.836,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 1.0,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.5,
+        "experience": 1.0,
+        "education": 0.725,
+        "skills": 0.514
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "full_name": "Alex  Chen",
+    "primary_email": "alex.chen@bigtech.com",
+    "phone": "+14155550198",
+    "city": "San Francisco",
+    "country": "US",
+    "skills": [
+      "python",
+      "tensorflow",
+      "pytorch",
+      "kubernetes",
+      "spark",
+      "sql",
+      "cpp"
+    ],
+    "github": "https://github.com/alexchen",
+    "years_experience": null,
+    "_confidence": {
+      "overall": 0.809,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 1.0,
+        "location": 0.9,
+        "links": 0.925,
+        "headline": 0.9,
+        "years_experience": 0.0,
+        "experience": 0.925,
+        "education": 0.825,
+        "skills": 0.45
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "full_name": "Sam Wilson",
+    "primary_email": "sam.wilson@devhouse.com",
+    "phone": "+15559876543",
+    "city": null,
+    "country": null,
+    "skills": [
+      "go",
+      "python",
+      "postgresql",
+      "redis",
+      "grpc",
+      "docker"
+    ],
+    "github": "https://github.com/samwilson-dev",
+    "years_experience": 4.0,
+    "_confidence": {
+      "overall": 0.648,
+      "per_field": {
+        "full_name": 0.8,
+        "emails": 0.8,
+        "phones": 0.9,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.8,
+        "years_experience": 0.5,
+        "experience": 0.825,
+        "education": 0.0,
+        "skills": 0.25
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "full_name": "Emily Zhang",
+    "primary_email": "emily.zhang@cloudscale.io",
+    "phone": "+16505550237",
+    "city": "Seattle",
+    "country": "US",
+    "skills": [
+      "kubernetes",
+      "docker",
+      "terraform",
+      "aws",
+      "gcp",
+      "python",
+      "go",
+      "ansible",
+      "jenkins"
+    ],
+    "github": "https://github.com/emilyzhang",
+    "years_experience": null,
+    "_confidence": {
+      "overall": 0.833,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 0.9,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.0,
+        "experience": 0.825,
+        "education": 0.725,
+        "skills": 0.9
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "full_name": "The Octocat",
+    "primary_email": "octocat@github.com",
+    "phone": null,
+    "city": "San Francisco",
+    "country": null,
+    "skills": null,
+    "github": "https://github.com/octocat",
+    "years_experience": null,
+    "_confidence": {
+      "overall": 0.465,
+      "per_field": {
+        "full_name": 0.7,
+        "emails": 0.7,
+        "phones": 0.0,
+        "location": 0.7,
+        "links": 0.825,
+        "headline": 0.7,
+        "years_experience": 0.0,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.0
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile",
+        "Candidate has no skills listed"
+      ],
+      "error_count": 0,
+      "warning_count": 2
+    }
+  },
+  {
+    "full_name": "Maria Garcia",
+    "primary_email": "maria.g@startup.io",
+    "phone": null,
+    "city": null,
+    "country": null,
+    "skills": null,
+    "github": null,
+    "years_experience": null,
+    "_confidence": {
+      "overall": 0.502,
+      "per_field": {
+        "full_name": 0.8,
+        "emails": 0.8,
+        "phones": 0.0,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.8,
+        "years_experience": 0.0,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.0
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile",
+        "Candidate has no skills listed"
+      ],
+      "error_count": 0,
+      "warning_count": 2
+    }
+  },
+  {
+    "full_name": "Lisa Park",
+    "primary_email": "lisa.park@enterprise.com",
+    "phone": "+16505550142",
+    "city": null,
+    "country": null,
+    "skills": [
+      "machine-learning",
+      "python",
+      "tensorflow",
+      "pytorch",
+      "sql"
+    ],
+    "github": "https://github.com/lisapark",
+    "years_experience": 7.0,
+    "_confidence": {
+      "overall": 0.493,
+      "per_field": {
+        "full_name": 0.5,
+        "emails": 0.5,
+        "phones": 0.5,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.0,
+        "years_experience": 0.5,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.5
+      }
+    },
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no email addresses - unusual for a complete profile"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  }
+]

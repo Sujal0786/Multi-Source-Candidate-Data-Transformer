@@ -1,0 +1,44 @@
+--- Candidate Notes ---
+
+Candidate: Priya Sharma
+Email: priya.sharma@techcorp.com
+Phone: +91 98765 43210
+Skills: Python, Java, AWS, Kubernetes, Docker
+Currently at TechCorp India as a Senior SWE. 5+ years experience.
+Strong backend engineer with microservices expertise. Graduated from IIT Bombay in 2018.
+LinkedIn: https://linkedin.com/in/priya-sharma
+Notes: Excellent communicator. Led a team of 6. Interested in principal engineer roles.
+
+---
+
+Candidate: John Doe
+Email: john.doe@gmail.com
+Skills: JavaScript, React, Node.js, TypeScript, MongoDB
+Full stack developer at Acme Inc. 3 years of experience.
+BS in Computer Science from MIT (2020).
+Portfolio: https://johndoe.dev
+Notes: Very enthusiastic, great cultural fit. Looking for senior role with mentorship opportunities.
+
+---
+
+Candidate: Lisa Park
+Email: lisa.park@enterprise.com
+Phone: (650) 555-0142
+Skills: Machine Learning, Python, TensorFlow, PyTorch, SQL
+Data scientist with 7 years experience. PhD from Stanford in ML/AI (2019).
+Currently at Enterprise AI as Lead Data Scientist.
+GitHub: https://github.com/lisapark
+Notes: Published 12 papers. Strong research background. Wants to transition into applied ML engineering.
+
+---
+
+Candidate: Sam Wilson
+Email: sam.wilson@devhouse.com
+Phone: 555-987-6543
+Skills: Go, Python, PostgreSQL, Redis, gRPC, Docker
+Backend developer at DevHouse. 4 years experience.
+BS from Georgia Tech (2021).
+GitHub: https://github.com/samwilson-dev
+Notes: Solid systems thinker. Built high-throughput event processing pipeline. Interested in distributed systems roles.
+
+---

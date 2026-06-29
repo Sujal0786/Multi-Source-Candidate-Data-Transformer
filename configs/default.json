@@ -1,0 +1,77 @@
+{
+  "fields": [
+    {
+      "path": "candidate_id",
+      "type": "string",
+      "required": true,
+      "description": "Unique deterministic identifier generated from candidate attributes"
+    },
+    {
+      "path": "full_name",
+      "type": "string",
+      "required": true,
+      "description": "Canonical full name of the candidate"
+    },
+    {
+      "path": "emails",
+      "type": "string[]",
+      "description": "All known email addresses, deduplicated and lowercased"
+    },
+    {
+      "path": "phones",
+      "type": "string[]",
+      "normalize": "E164",
+      "description": "All known phone numbers normalized to E.164 format where possible"
+    },
+    {
+      "path": "location",
+      "type": "object",
+      "description": "Parsed location with city, state/region, and country fields"
+    },
+    {
+      "path": "links",
+      "type": "object",
+      "description": "Social and professional profile URLs (linkedin, github, portfolio, etc.)"
+    },
+    {
+      "path": "headline",
+      "type": "string",
+      "description": "Current job title or professional headline"
+    },
+    {
+      "path": "years_experience",
+      "type": "number",
+      "description": "Estimated total years of professional experience"
+    },
+    {
+      "path": "skills",
+      "type": "object[]",
+      "description": "Aggregated skills with source and confidence metadata"
+    },
+    {
+      "path": "experience",
+      "type": "object[]",
+      "description": "Work history entries with employer, role, dates, and description"
+    },
+    {
+      "path": "education",
+      "type": "object[]",
+      "description": "Education entries with school, degree, major, and graduation year"
+    },
+    {
+      "path": "provenance",
+      "type": "object[]",
+      "description": "Audit trail showing which source contributed each field"
+    },
+    {
+      "path": "overall_confidence",
+      "type": "number",
+      "description": "Aggregate confidence score (0.0-1.0) based on source agreement and data completeness"
+    }
+  ],
+  "include_confidence": true,
+  "include_provenance": true,
+  "on_missing": "null",
+  "output_format": "json",
+  "description": "Default configuration that outputs the FULL canonical candidate schema with all fields, confidence scores, and provenance tracking enabled."
+}

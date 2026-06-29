@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:10,000
+Hello! I am showcasing the Multi-Source Candidate Data Transformer built for the Eightfold AI Engineering Intern Assignment.
+
+2
+00:00:10,000 --> 00:00:30,000
+This project processes candidate records across multiple structured and unstructured sources including Recruiter CSVs, ATS JSON exports, and free-text notes.
+
+3
+00:00:30,000 --> 00:00:55,000
+Running the CLI using our default schema configuration, the pipeline executes sequentially across 7 stages.
+
+4
+00:00:55,000 --> 00:01:20,000
+The output is merged into a clean Canonical Profile format containing E.164 phone numbers, ISO country codes, and audit provenance trails.
+
+5
+00:01:20,000 --> 00:01:40,000
+Without editing any python code, we can reshape the output at runtime using a config JSON to select fields and toggle metadata.
+
+6
+00:01:40,000 --> 00:02:00,000
+The system degrades gracefully on malformed JSON or corrupted CSVs instead of crashing.
+
+7
+00:02:00,000 --> 00:02:15,000
+To ensure regression safety, I built a test suite with 88 tests covering all extraction and parsing edge cases.
+
+8
+00:02:15,000 --> 00:02:45,000
+I decoupled the internal Canonical Profile model from the runtime Projection Layer, ensuring a deterministic, explainable, and configurable integration engine. Thank you!

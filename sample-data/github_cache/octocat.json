@@ -1,0 +1,77 @@
+{
+  "profile": {
+    "login": "octocat",
+    "name": "The Octocat",
+    "email": "octocat@github.com",
+    "bio": "GitHub mascot and full-stack developer. I love open source!",
+    "location": "San Francisco",
+    "company": "@github",
+    "blog": "https://github.blog",
+    "html_url": "https://github.com/octocat",
+    "public_repos": 8,
+    "followers": 14000,
+    "following": 9,
+    "created_at": "2011-01-25T18:44:36Z"
+  },
+  "repos": [
+    {
+      "name": "Hello-World",
+      "description": "My first repository on GitHub!",
+      "language": "JavaScript",
+      "stargazers_count": 2500,
+      "forks_count": 1800,
+      "fork": false,
+      "topics": ["javascript", "tutorial", "beginner-friendly"],
+      "updated_at": "2026-05-10T14:30:00Z"
+    },
+    {
+      "name": "Spoon-Knife",
+      "description": "This repo is for demonstration purposes. Fork and pull request practice.",
+      "language": "HTML",
+      "stargazers_count": 12000,
+      "forks_count": 135000,
+      "fork": false,
+      "topics": ["html", "css", "open-source"],
+      "updated_at": "2026-06-01T09:15:00Z"
+    },
+    {
+      "name": "python-ml-project",
+      "description": "Machine learning experiments with TensorFlow and scikit-learn",
+      "language": "Python",
+      "stargazers_count": 500,
+      "forks_count": 120,
+      "fork": false,
+      "topics": ["python", "machine-learning", "tensorflow", "scikit-learn"],
+      "updated_at": "2026-04-22T11:00:00Z"
+    },
+    {
+      "name": "octocat-api",
+      "description": "REST API built with Go for managing octocats",
+      "language": "Go",
+      "stargazers_count": 340,
+      "forks_count": 85,
+      "fork": false,
+      "topics": ["go", "rest-api", "backend"],
+      "updated_at": "2026-03-15T16:45:00Z"
+    },
+    {
+      "name": "react-dashboard",
+      "description": "Admin dashboard template built with React and TypeScript",
+      "language": "TypeScript",
+      "stargazers_count": 780,
+      "forks_count": 210,
+      "fork": false,
+      "topics": ["react", "typescript", "dashboard", "frontend"],
+      "updated_at": "2026-06-20T08:30:00Z"
+    }
+  ],
+  "languages": {
+    "JavaScript": 125000,
+    "Python": 85000,
+    "HTML": 45000,
+    "CSS": 30000,
+    "TypeScript": 22000,
+    "Go": 18000,
+    "Shell": 5000
+  }
+}

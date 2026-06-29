@@ -1,0 +1,1722 @@
+[
+  {
+    "candidate_id": "27b17e32-b54b-41d7-a150-60c01e5ce7a6",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@techcorp.com"
+    ],
+    "phones": [
+      "+919876543210",
+      "+91987654321"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "region": "Karnataka",
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/priya-sharma",
+      "github": "https://github.com/priyasharma",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 5.0,
+    "skills": [
+      {
+        "name": "python",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "java",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "aws",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "docker",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "postgresql",
+        "confidence": 0.3,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "react",
+        "confidence": 0.3,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "kubernetes",
+        "confidence": 0.167,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "TechCorp India",
+        "title": "Senior Software Engineer",
+        "start": "2021-03",
+        "end": null,
+        "summary": "Leading backend microservices team of 6 engineers. Architected event-driven order processing system handling 50K requests/min."
+      },
+      {
+        "company": "StartupXYZ",
+        "title": "Software Engineer",
+        "start": "2018-06",
+        "end": "2021-02",
+        "summary": "Built REST APIs and data pipelines using Python and AWS. Reduced API latency by 40%."
+      },
+      {
+        "company": "techcorp.com\nPhone:",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[TechCorp India]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[StartupXYZ]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[techcorp.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[IIT Bombay]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.809,
+    "_confidence": {
+      "overall": 0.809,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 0.9,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.5,
+        "experience": 0.925,
+        "education": 0.725,
+        "skills": 0.452
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[TechCorp India]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[StartupXYZ]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[techcorp.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[IIT Bombay]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  {
+    "candidate_id": "a5be0b5c-f6dc-4e70-89fd-4ae33c6a3495",
+    "full_name": "John M. Doe",
+    "emails": [
+      "john.doe@gmail.com"
+    ],
+    "phones": [
+      "+15551234567"
+    ],
+    "location": {
+      "city": "Austin",
+      "region": "Texas",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": null,
+      "portfolio": "https://johndoe.dev",
+      "other": []
+    },
+    "headline": "Full Stack Developer",
+    "years_experience": 3.0,
+    "skills": [
+      {
+        "name": "javascript",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "react",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "nodejs",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "typescript",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "mongodb",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "graphql",
+        "confidence": 0.3,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "docker",
+        "confidence": 0.3,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Incorporated",
+        "title": "Full Stack Developer",
+        "start": "2022-01",
+        "end": null,
+        "summary": "Building customer-facing SaaS platform with React and Node.js. Improved page load time by 60%."
+      },
+      {
+        "company": "WebWorks Studio",
+        "title": "Junior Developer",
+        "start": "2020-08",
+        "end": "2021-12",
+        "summary": "Developed responsive web applications and maintained CI/CD pipelines."
+      },
+      {
+        "company": "Acme Inc",
+        "title": "Full Stack Developer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "gmail.com\nSkills:",
+        "title": "with mentorship opportunities",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "Massachusetts Institute of Technology",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2020
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[Acme Incorporated]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[WebWorks Studio]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[Acme Inc]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[gmail.com\nSkills:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[Massachusetts Institute of Technology]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.836,
+    "_confidence": {
+      "overall": 0.836,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 1.0,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.5,
+        "experience": 1.0,
+        "education": 0.725,
+        "skills": 0.514
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[Acme Incorporated]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[WebWorks Studio]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[Acme Inc]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[gmail.com\nSkills:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[Massachusetts Institute of Technology]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  {
+    "candidate_id": "3ac5efc8-bb02-417e-bf67-9dec6c0010cb",
+    "full_name": "Alex  Chen",
+    "emails": [
+      "alex.chen@bigtech.com"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/alexchen-ml",
+      "github": "https://github.com/alexchen",
+      "portfolio": null,
+      "other": [
+        "https://scholar.google.com/citations?user=alexchen"
+      ]
+    },
+    "headline": "Machine Learning Engineer",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "python",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "tensorflow",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "pytorch",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "kubernetes",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "spark",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "sql",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "cpp",
+        "confidence": 0.45,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "BigTech Corporation",
+        "title": "Machine Learning Engineer",
+        "start": "2020-09",
+        "end": null,
+        "summary": "Designing and deploying production ML models for recommendation systems. Models serve 10M+ daily active users."
+      },
+      {
+        "company": "AI Research Lab",
+        "title": "Research Assistant",
+        "start": "2018-01",
+        "end": "2020-08",
+        "summary": "Published 3 papers on NLP and transformer architectures at top-tier conferences."
+      },
+      {
+        "company": "BigTech Corp",
+        "title": "ML Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.S.",
+        "field": "Computer Science — AI Track",
+        "end_year": 2020
+      },
+      {
+        "institution": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Electrical Engineering & Computer Science",
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.other",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "experience[BigTech Corporation]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[AI Research Lab]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[BigTech Corp]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[Stanford University]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[UC Berkeley]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.809,
+    "_confidence": {
+      "overall": 0.809,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 1.0,
+        "location": 0.9,
+        "links": 0.925,
+        "headline": 0.9,
+        "years_experience": 0.0,
+        "experience": 0.925,
+        "education": 0.825,
+        "skills": 0.45
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.other",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json,recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "experience[BigTech Corporation]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[AI Research Lab]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[BigTech Corp]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[Stanford University]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[UC Berkeley]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  {
+    "candidate_id": "aef46cda-7d26-45fb-ba10-41b4c784a63b",
+    "full_name": "Sam Wilson",
+    "emails": [
+      "sam.wilson@devhouse.com"
+    ],
+    "phones": [
+      "+15559876543"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/samwilson-dev",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Backend Developer",
+    "years_experience": 4.0,
+    "skills": [
+      {
+        "name": "go",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "python",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "postgresql",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "redis",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "grpc",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "docker",
+        "confidence": 0.25,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "DevHouse",
+        "title": "Backend Developer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "devhouse.com\nPhone:",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[DevHouse]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[devhouse.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.648,
+    "_confidence": {
+      "overall": 0.648,
+      "per_field": {
+        "full_name": 0.8,
+        "emails": 0.8,
+        "phones": 0.9,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.8,
+        "years_experience": 0.5,
+        "experience": 0.825,
+        "education": 0.0,
+        "skills": 0.25
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv,recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[DevHouse]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[devhouse.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  {
+    "candidate_id": "37f133f2-c103-4707-854b-32305b3b1ff3",
+    "full_name": "Emily Zhang",
+    "emails": [
+      "emily.zhang@cloudscale.io"
+    ],
+    "phones": [
+      "+16505550237"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": "Washington",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/emilyzhang-devops",
+      "github": "https://github.com/emilyzhang",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "DevOps Engineer",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "kubernetes",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "docker",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "terraform",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "aws",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "gcp",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "python",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "go",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "ansible",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "jenkins",
+        "confidence": 0.9,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "CloudScale Systems",
+        "title": "Senior DevOps Engineer",
+        "start": "2019-04",
+        "end": null,
+        "summary": "Managing Kubernetes clusters across 3 cloud providers. Reduced deployment time from 45 min to 5 min."
+      },
+      {
+        "company": "NetOps Inc",
+        "title": "Systems Engineer",
+        "start": "2016-07",
+        "end": "2019-03",
+        "summary": "Automated infrastructure provisioning with Terraform and Ansible for 200+ servers."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "B.S.",
+        "field": "Computer Engineering",
+        "end_year": 2016
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "experience[CloudScale Systems]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[NetOps Inc]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[University of Washington]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.833,
+    "_confidence": {
+      "overall": 0.833,
+      "per_field": {
+        "full_name": 0.9,
+        "emails": 0.9,
+        "phones": 0.9,
+        "location": 0.9,
+        "links": 0.825,
+        "headline": 0.9,
+        "years_experience": 0.0,
+        "experience": 0.825,
+        "education": 0.725,
+        "skills": 0.9
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "single"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "experience[CloudScale Systems]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "experience[NetOps Inc]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      },
+      {
+        "field": "education[University of Washington]",
+        "source": "ats_json",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  },
+  {
+    "candidate_id": "7330316d-42dd-4eac-ba89-59134cafd9f1",
+    "full_name": "The Octocat",
+    "emails": [
+      "octocat@github.com"
+    ],
+    "phones": null,
+    "location": {
+      "city": "San Francisco",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/octocat",
+      "portfolio": "https://github.blog",
+      "other": []
+    },
+    "headline": "GitHub mascot and full-stack developer. I love open source!",
+    "years_experience": null,
+    "skills": null,
+    "experience": [
+      {
+        "company": "github",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": "Current company from GitHub profile (octocat)"
+      }
+    ],
+    "education": null,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "github_api",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "links.github",
+        "source": "github_api",
+        "method": "priority"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "github_api",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "experience[github]",
+        "source": "github_api",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.465,
+    "_confidence": {
+      "overall": 0.465,
+      "per_field": {
+        "full_name": 0.7,
+        "emails": 0.7,
+        "phones": 0.0,
+        "location": 0.7,
+        "links": 0.825,
+        "headline": 0.7,
+        "years_experience": 0.0,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.0
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "github_api",
+        "method": "union"
+      },
+      {
+        "field": "location",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "links.github",
+        "source": "github_api",
+        "method": "priority"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "github_api",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "github_api",
+        "method": "single"
+      },
+      {
+        "field": "experience[github]",
+        "source": "github_api",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no skills listed"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "candidate_id": "8e3988f4-f8b6-4088-8b93-7487dea48b62",
+    "full_name": "Maria Garcia",
+    "emails": [
+      "maria.g@startup.io"
+    ],
+    "phones": null,
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Scientist",
+    "years_experience": null,
+    "skills": null,
+    "experience": [
+      {
+        "company": "InnovateTech",
+        "title": "Data Scientist",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "single"
+      },
+      {
+        "field": "experience[InnovateTech]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.502,
+    "_confidence": {
+      "overall": 0.502,
+      "per_field": {
+        "full_name": 0.8,
+        "emails": 0.8,
+        "phones": 0.0,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.8,
+        "years_experience": 0.0,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.0
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "union"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "single"
+      },
+      {
+        "field": "experience[InnovateTech]",
+        "source": "recruiter_csv",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Candidate has no skills listed"
+      ],
+      "error_count": 0,
+      "warning_count": 1
+    }
+  },
+  {
+    "candidate_id": "c944c503-dbad-43f9-a24f-2cf031a898de",
+    "full_name": "Lisa Park",
+    "emails": [
+      "lisa.park@enterprise.com"
+    ],
+    "phones": [
+      "+16505550142"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/lisapark",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": 7.0,
+    "skills": [
+      {
+        "name": "machine-learning",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "python",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "tensorflow",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "pytorch",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "sql",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "enterprise.com\nPhone:",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_notes",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[enterprise.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      }
+    ],
+    "overall_confidence": 0.493,
+    "_confidence": {
+      "overall": 0.493,
+      "per_field": {
+        "full_name": 0.5,
+        "emails": 0.5,
+        "phones": 0.5,
+        "location": 0.725,
+        "links": 0.725,
+        "headline": 0.0,
+        "years_experience": 0.5,
+        "experience": 0.725,
+        "education": 0.0,
+        "skills": 0.5
+      }
+    },
+    "_provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_notes",
+        "method": "single"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "priority"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes",
+        "method": "union"
+      },
+      {
+        "field": "experience[enterprise.com\nPhone:]",
+        "source": "recruiter_notes",
+        "method": "direct_extraction"
+      }
+    ],
+    "_validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "error_count": 0,
+      "warning_count": 0
+    }
+  }
+]

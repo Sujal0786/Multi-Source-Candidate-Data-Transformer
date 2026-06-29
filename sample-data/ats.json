@@ -1,0 +1,157 @@
+[
+  {
+    "applicant_id": "ATS-001",
+    "applicant_name": "Priya Sharma",
+    "contact_email": "priya.sharma@techcorp.com",
+    "contact_phone": "09876543210",
+    "current_location": "Bangalore, Karnataka, India",
+    "job_title": "Senior Software Engineer",
+    "work_history": [
+      {
+        "employer": "TechCorp India",
+        "role": "Senior Software Engineer",
+        "start_date": "2021-03",
+        "end_date": null,
+        "description": "Leading backend microservices team of 6 engineers. Architected event-driven order processing system handling 50K requests/min."
+      },
+      {
+        "employer": "StartupXYZ",
+        "role": "Software Engineer",
+        "start_date": "2018-06",
+        "end_date": "2021-02",
+        "description": "Built REST APIs and data pipelines using Python and AWS. Reduced API latency by 40%."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "IIT Bombay",
+        "degree_type": "B.Tech",
+        "major": "Computer Science",
+        "graduation_year": 2018
+      }
+    ],
+    "tech_skills": ["Python", "Java", "AWS", "Docker", "PostgreSQL", "React"],
+    "social_profiles": {
+      "linkedin": "https://linkedin.com/in/priya-sharma",
+      "github": "https://github.com/priyasharma"
+    }
+  },
+  {
+    "applicant_id": "ATS-002",
+    "applicant_name": "John M. Doe",
+    "contact_email": "john.doe@gmail.com",
+    "contact_phone": "5551234567",
+    "current_location": "Austin, TX, USA",
+    "job_title": "Full Stack Developer",
+    "work_history": [
+      {
+        "employer": "Acme Incorporated",
+        "role": "Full Stack Developer",
+        "start_date": "2022-01",
+        "end_date": null,
+        "description": "Building customer-facing SaaS platform with React and Node.js. Improved page load time by 60%."
+      },
+      {
+        "employer": "WebWorks Studio",
+        "role": "Junior Developer",
+        "start_date": "2020-08",
+        "end_date": "2021-12",
+        "description": "Developed responsive web applications and maintained CI/CD pipelines."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "Massachusetts Institute of Technology",
+        "degree_type": "B.S.",
+        "major": "Computer Science",
+        "graduation_year": 2020
+      }
+    ],
+    "tech_skills": ["JavaScript", "React", "Node.js", "TypeScript", "MongoDB", "GraphQL", "Docker"],
+    "social_profiles": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "portfolio": "https://johndoe.dev"
+    }
+  },
+  {
+    "applicant_id": "ATS-003",
+    "applicant_name": "Alex  Chen",
+    "contact_email": "alex.chen@bigtech.com",
+    "contact_phone": "+14155550198",
+    "current_location": "San Francisco, CA, USA",
+    "job_title": "Machine Learning Engineer",
+    "work_history": [
+      {
+        "employer": "BigTech Corporation",
+        "role": "Machine Learning Engineer",
+        "start_date": "2020-09",
+        "end_date": null,
+        "description": "Designing and deploying production ML models for recommendation systems. Models serve 10M+ daily active users."
+      },
+      {
+        "employer": "AI Research Lab",
+        "role": "Research Assistant",
+        "start_date": "2018-01",
+        "end_date": "2020-08",
+        "description": "Published 3 papers on NLP and transformer architectures at top-tier conferences."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "Stanford University",
+        "degree_type": "M.S.",
+        "major": "Computer Science — AI Track",
+        "graduation_year": 2020
+      },
+      {
+        "school": "UC Berkeley",
+        "degree_type": "B.S.",
+        "major": "Electrical Engineering & Computer Science",
+        "graduation_year": 2018
+      }
+    ],
+    "tech_skills": ["Python", "TensorFlow", "PyTorch", "Kubernetes", "Spark", "SQL", "C++"],
+    "social_profiles": {
+      "linkedin": "https://linkedin.com/in/alexchen-ml",
+      "github": "https://github.com/alexchen",
+      "google_scholar": "https://scholar.google.com/citations?user=alexchen"
+    }
+  },
+  {
+    "applicant_id": "ATS-004",
+    "applicant_name": "Emily Zhang",
+    "contact_email": "emily.zhang@cloudscale.io",
+    "contact_phone": "+1-650-555-0237",
+    "current_location": "Seattle, WA, USA",
+    "job_title": "DevOps Engineer",
+    "work_history": [
+      {
+        "employer": "CloudScale Systems",
+        "role": "Senior DevOps Engineer",
+        "start_date": "2019-04",
+        "end_date": null,
+        "description": "Managing Kubernetes clusters across 3 cloud providers. Reduced deployment time from 45 min to 5 min."
+      },
+      {
+        "employer": "NetOps Inc",
+        "role": "Systems Engineer",
+        "start_date": "2016-07",
+        "end_date": "2019-03",
+        "description": "Automated infrastructure provisioning with Terraform and Ansible for 200+ servers."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "University of Washington",
+        "degree_type": "B.S.",
+        "major": "Computer Engineering",
+        "graduation_year": 2016
+      }
+    ],
+    "tech_skills": ["Kubernetes", "Docker", "Terraform", "AWS", "GCP", "Python", "Go", "Ansible", "Jenkins"],
+    "social_profiles": {
+      "linkedin": "https://linkedin.com/in/emilyzhang-devops",
+      "github": "https://github.com/emilyzhang"
+    }
+  }
+]

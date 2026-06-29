@@ -1,0 +1,10 @@
+{
+  "fields": [
+    { "path": "full_name", "type": "string", "required": true },
+    { "path": "missing_required_field", "from": "links.non_existent", "type": "string", "required": true }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "error",
+  "description": "A validation error configuration for checking the error behavior on missing required fields."
+}

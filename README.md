@@ -14,7 +14,7 @@ The transformer utilizes a metadata-driven **Projection Layer** to dynamically r
 
 Below is the high-resolution architecture diagram illustrating the candidate data ingestion and transformation flow:
 
-![Architecture](unrequired/architecture_diagram.png)
+![Architecture](assets/architecture_diagram.png)
 
 ### Ingestion Stages
 1. **Detector**: Sniffs file paths, scans file headers/delimiters, and registers appropriate extractors.
